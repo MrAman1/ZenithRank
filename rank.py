@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ZenithRank — Offline Multi-Stage Candidate Ranking Engine
+zenithRank — Offline Multi-Stage Candidate Ranking Engine
 ==========================================================
 
 Processes a pool of up to 100,000 candidate profiles from a JSONL(.gz) file,
